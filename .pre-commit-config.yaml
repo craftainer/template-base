@@ -126,7 +126,7 @@ repos:
         stages: [manual]
 
   - repo: https://github.com/google/osv-scanner
-    rev: v2.8.0
+    rev: v2.8.1
     hooks:
       # Online (queries osv.dev). Only runs when a supported lockfile is
       # in the file set: with none, osv-scanner exits 128 ("no packages
